@@ -46,6 +46,11 @@ END
 LANGUAGE ~English~ ~english~ 
   ~spstuff/lang/english/weidu.tra~ // English
   ~spstuff/lang/english/game.tra~
+LANGUAGE ~Schinese~ ~schinese~
+  ~spstuff/lang/english/weidu.tra~ // English fallback
+  ~spstuff/lang/english/game.tra~
+  ~spstuff/lang/schinese/weidu.tra~ // Simplified Chinese
+  ~spstuff/lang/schinese/game.tra~
 LANGUAGE ~Deutsch (Übersetzung von Jester)~ ~german~
   ~spstuff/lang/english/weidu.tra~ // English
   ~spstuff/lang/english/game.tra~
